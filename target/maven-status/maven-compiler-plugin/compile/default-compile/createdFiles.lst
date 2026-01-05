@@ -1,0 +1,9 @@
+com/example/jsonreader/service/JsonParser.class
+com/example/jsonreader/model/User.class
+com/example/jsonreader/service/JsonParser$1.class
+com/example/jsonreader/model/Company.class
+com/example/jsonreader/model/Address$Geo.class
+com/example/jsonreader/util/FileWriter.class
+com/example/jsonreader/Main.class
+com/example/jsonreader/service/ApiService.class
+com/example/jsonreader/model/Address.class
